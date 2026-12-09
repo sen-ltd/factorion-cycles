@@ -1,0 +1,23 @@
+{
+  "name": "factorion-cycles",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Every factorion and every cycle of the sum-of-digit-factorials map, found by walking digit multisets instead of numbers, and the published tables rechecked. TypeScript, no runtime deps.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "census": "node tools/census.mts",
+    "fixed": "node tools/fixed.mts",
+    "verify": "node tools/verify.mts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.5"
+  },
+  "license": "MIT"
+}

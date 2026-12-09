@@ -1,0 +1,297 @@
+{
+ "topCensus": 20,
+ "topFixed": 38,
+ "checks": [
+  {
+   "source": "this repo",
+   "claim": "factorion search and cycle census, bases 2–20",
+   "ours": "same factorions in every base",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 2: factorions ∅; cycles ∅",
+   "ours": "factorions ∅; no cycles",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 3: factorions ∅; cycles ∅",
+   "ours": "factorions ∅; no cycles",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 4: factorions 13; cycles 3 → 12 → 3",
+   "ours": "factorions 13; 3 → 12 → 3",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 5: factorions 144; cycles ∅",
+   "ours": "factorions 144; no cycles",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 6: factorions 41, 42; cycles ∅",
+   "ours": "factorions 41, 42; no cycles",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 7: factorions ∅; cycles 36 → 2055 → 465 → 2343 → 53 → 240 → 36",
+   "ours": "factorions ∅; 36 → 2055 → 465 → 2343 → 53 → 240 → 36",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 8: factorions ∅; cycles 3 → 6 → 1320 → 12 → 3; 175 → 12051 → 175",
+   "ours": "factorions ∅; 3 → 6 → 1320 → 12 → 3; 175 → 12051 → 175",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 9: factorions 62558; cycles ∅",
+   "ours": "factorions 62558; a 15-cycle through 308",
+   "ok": false
+  },
+  {
+   "source": "Wikipedia table",
+   "claim": "base 10: factorions 145, 40585; cycles 871 → 45361 → 871; 872 → 45362 → 872; 169 → 363601 → 1454 → 169",
+   "ours": "factorions 145, 40585; 169 → 363601 → 1454 → 169; 871 → 45361 → 871; 872 → 45362 → 872",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia, b = (m−1)!",
+   "claim": "m = 4, b = 6: 25 and 26 are factorions",
+   "ours": "base 6 factorions: 1, 2, 25, 26",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia, b = (m−1)!",
+   "claim": "m = 5, b = 24: 121 and 122 are factorions",
+   "ours": "base 24 factorions: 1, 2, 121, 122",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia, b = m! − m + 1",
+   "claim": "m = 3, b = 4: 7 is a factorion",
+   "ours": "base 4 factorions: 1, 2, 7",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia, b = m! − m + 1",
+   "claim": "m = 4, b = 21: 25 is a factorion",
+   "ours": "base 21 factorions: 1, 2, 25",
+   "ok": true
+  },
+  {
+   "source": "Wikipedia",
+   "claim": "for b > 2, numbers with k ≥ b digits always map down (so cycles live below b^b)",
+   "ours": "largest digit count that can map up: D_b ≤ b − 1 in every base 3–38",
+   "ok": true
+  },
+  {
+   "source": "OEIS A193163 (b-file, rows 2–39)",
+   "claim": "factorions in bases 2–39, 114 terms",
+   "ours": "same in all 37 rows searched (bases 2–38; row 39 not searched)",
+   "ok": true
+  },
+  {
+   "source": "OEIS A014080",
+   "claim": "factorions in base 10: 1, 2, 145, 40585",
+   "ours": "1, 2, 145, 40585",
+   "ok": true
+  },
+  {
+   "source": "OEIS A254499",
+   "claim": "f(f(k)) = k: 1, 2, 145, 871, 872, 40585, 45361, 45362",
+   "ours": "1, 2, 145, 871, 872, 40585, 45361, 45362",
+   "ok": true
+  },
+  {
+   "source": "OEIS A214285",
+   "claim": "amicable pairs: 871, 45361, 872, 45362",
+   "ours": "871, 45361, 872, 45362",
+   "ok": true
+  },
+  {
+   "source": "OEIS A306955",
+   "claim": "f(f(f(k))) = k: 1, 2, 145, 169, 1454, 40585, 363601",
+   "ours": "1, 2, 145, 169, 1454, 40585, 363601",
+   "ok": true
+  },
+  {
+   "source": "OEIS A188284",
+   "claim": "every periodic point: 1, 2, 145, 169, 871, 872, 1454, 40585, 45361, 45362, 363601",
+   "ours": "1, 2, 145, 169, 871, 872, 1454, 40585, 45361, 45362, 363601",
+   "ok": true
+  },
+  {
+   "source": "OEIS A061602 (b-file)",
+   "claim": "sum of digit factorials, n = 0..1000",
+   "ours": "all the same",
+   "ok": true
+  },
+  {
+   "source": "OEIS A303935 (b-file)",
+   "claim": "size of the orbit of n, n = 0..1000",
+   "ours": "all the same",
+   "ok": true
+  },
+  {
+   "source": "OEIS A173447 (b-file)",
+   "claim": "steps to the end of the first cycle, n = 0..60",
+   "ours": "all the same (= orbit size − 1)",
+   "ok": true
+  },
+  {
+   "source": "OEIS A188283 (b-file)",
+   "claim": "49 numbers ≤ 2003 whose orbit ends at a factorion",
+   "ours": "the same list, none missing",
+   "ok": true
+  },
+  {
+   "source": "Kiss (1977), via OEIS A303935 / A306955",
+   "claim": "base 10: apart from the factorions, only the cycles 169 → 363601 → 1454 and 871 ↔ 45361, 872 ↔ 45362",
+   "ours": "169 → 363601 → 1454; 871 → 45361; 872 → 45362",
+   "ok": true
+  }
+ ],
+ "summary": [
+  {
+   "base": 2,
+   "factorions": 2,
+   "cycles": 0,
+   "periodic": 2,
+   "longest": 1
+  },
+  {
+   "base": 3,
+   "factorions": 2,
+   "cycles": 0,
+   "periodic": 2,
+   "longest": 1
+  },
+  {
+   "base": 4,
+   "factorions": 3,
+   "cycles": 1,
+   "periodic": 5,
+   "longest": 2
+  },
+  {
+   "base": 5,
+   "factorions": 3,
+   "cycles": 0,
+   "periodic": 3,
+   "longest": 1
+  },
+  {
+   "base": 6,
+   "factorions": 4,
+   "cycles": 0,
+   "periodic": 4,
+   "longest": 1
+  },
+  {
+   "base": 7,
+   "factorions": 2,
+   "cycles": 1,
+   "periodic": 8,
+   "longest": 6
+  },
+  {
+   "base": 8,
+   "factorions": 2,
+   "cycles": 2,
+   "periodic": 8,
+   "longest": 4
+  },
+  {
+   "base": 9,
+   "factorions": 3,
+   "cycles": 1,
+   "periodic": 18,
+   "longest": 15
+  },
+  {
+   "base": 10,
+   "factorions": 4,
+   "cycles": 3,
+   "periodic": 11,
+   "longest": 3
+  },
+  {
+   "base": 11,
+   "factorions": 5,
+   "cycles": 4,
+   "periodic": 71,
+   "longest": 41
+  },
+  {
+   "base": 12,
+   "factorions": 2,
+   "cycles": 4,
+   "periodic": 66,
+   "longest": 45
+  },
+  {
+   "base": 13,
+   "factorions": 3,
+   "cycles": 3,
+   "periodic": 125,
+   "longest": 91
+  },
+  {
+   "base": 14,
+   "factorions": 3,
+   "cycles": 7,
+   "periodic": 462,
+   "longest": 240
+  },
+  {
+   "base": 15,
+   "factorions": 4,
+   "cycles": 3,
+   "periodic": 146,
+   "longest": 132
+  },
+  {
+   "base": 16,
+   "factorions": 3,
+   "cycles": 8,
+   "periodic": 696,
+   "longest": 246
+  },
+  {
+   "base": 17,
+   "factorions": 5,
+   "cycles": 5,
+   "periodic": 1698,
+   "longest": 937
+  },
+  {
+   "base": 18,
+   "factorions": 2,
+   "cycles": 12,
+   "periodic": 3677,
+   "longest": 2302
+  },
+  {
+   "base": 19,
+   "factorions": 2,
+   "cycles": 11,
+   "periodic": 3716,
+   "longest": 1449
+  },
+  {
+   "base": 20,
+   "factorions": 2,
+   "cycles": 14,
+   "periodic": 9264,
+   "longest": 3175
+  }
+ ]
+}

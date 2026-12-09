@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Factorions and their cycles: every one, in bases 2 to 20</title>
+    <meta
+      name="description"
+      content="145 = 1! + 4! + 5!. Every factorion and every cycle of the sum-of-digit-factorials map, found by walking digit multisets instead of numbers, and the published tables rechecked: Wikipedia's base-9 row misses a 15-cycle."
+    />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141518'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='15' font-weight='700' text-anchor='middle' fill='%23d9b45a'%3En!%3C/text%3E%3C/svg%3E"
+    />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Factorions and their cycles <span>every one, rechecked</span></h1>
+        <p class="sub">
+          <b>145 = 1! + 4! + 5!.</b> Add up the factorials of a number's digits and you get a new number. Numbers that
+          come back to themselves are <b>factorions</b>; numbers that come back after a few rounds form <b>cycles</b>.
+          Each base has only finitely many of both. This page finds them all by walking digit multisets, not numbers.
+        </p>
+        <p class="sub" id="lede"></p>
+      </header>
+
+      <div id="wrap">
+        <div class="stage">
+          <h3>follow a number <span class="dim">— any size, any base from 2 to 36</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <input id="inp" class="num" value="69" spellcheck="false" aria-label="number" />
+              <label class="sel">base <select id="base"></select></label>
+              <button id="go" class="primary">Follow</button>
+              <button data-x="145" data-b="10">145</button>
+              <button data-x="169" data-b="10">169</button>
+              <button data-x="308" data-b="9">308₉</button>
+              <button data-x="9" data-b="11">9₁₁</button>
+            </div>
+            <div id="check"></div>
+          </div>
+
+          <h3>every cycle in one base <span class="dim">— each ring is a cycle, dots are its numbers; hover, click to follow</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">base <select id="ringBase"></select></label>
+              <span id="ringNote" class="small dim"></span>
+            </div>
+            <canvas id="rings" width="1280" height="520" aria-label="cycles of the map"></canvas>
+            <div id="tip" class="tip" hidden></div>
+            <div id="cycList" class="cyc-list"></div>
+          </div>
+
+          <h3>numbers on a cycle, by base <span class="dim">— factorions included; hover a bar</span></h3>
+          <div class="panel">
+            <canvas id="bars" width="1280" height="340" aria-label="periodic points per base"></canvas>
+            <div id="tip2" class="tip" hidden></div>
+            <p id="barNote" class="small dim"></p>
+          </div>
+
+          <h3>run the census here <span class="dim">— in a Web Worker, on your machine</span></h3>
+          <div class="panel">
+            <div class="controls">
+              <label class="sel">base <select id="runBase"></select></label>
+              <button id="run" class="primary">Find every cycle</button>
+            </div>
+            <div id="runOut" class="dim">Base 13 walks 293,929 multisets in under a second; base 16 walks 7.7 million.</div>
+          </div>
+        </div>
+
+        <div class="side">
+          <h3>all bases <span class="dim">— click a row</span></h3>
+          <div class="panel">
+            <div class="scroll"><table id="baseTable"></table></div>
+          </div>
+          <h3>published tables <span class="dim">— rechecked</span></h3>
+          <div class="panel" id="checks"></div>
+        </div>
+      </div>
+
+      <footer>
+        Source, search code and data:
+        <a href="https://github.com/sen-ltd/factorion-cycles">github.com/sen-ltd/factorion-cycles</a> · MIT · SEN LLC
+      </footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

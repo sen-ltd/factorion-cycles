@@ -1,0 +1,5 @@
+# A214285 (b-file synthesized from sequence entry)
+1 871
+2 45361
+3 872
+4 45362

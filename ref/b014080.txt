@@ -1,0 +1,5 @@
+# A014080 (b-file synthesized from sequence entry)
+1 1
+2 2
+3 145
+4 40585

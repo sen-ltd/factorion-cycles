@@ -175,3 +175,10 @@ Node 22+ (the tools run `.mts` files directly). No runtime dependencies.
 ## License
 
 MIT © SEN LLC
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/factorion-cycles/
+- 📝 記事: https://qiita.com/sen-ltd/items/34462d3585b1824e1f06
+<!-- /sen-publish:links -->
